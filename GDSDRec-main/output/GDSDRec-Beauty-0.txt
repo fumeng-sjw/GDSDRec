@@ -1,0 +1,128 @@
+======================================================================================================================================================
+Namespace(model_name='GDSDRec', data_dir='datasets\\', output_dir='output', data_name='Beauty', eval_only=False, model_idx=0, cuda=0, noise_ratio=0.0, temperature=1.0, intent_num=64, sim='dot', hidden_size=64, num_hidden_layers=2, num_attention_heads=2, hidden_act='gelu', attention_probs_dropout_prob=0.5, hidden_dropout_prob=0.5, p=0.1, boundary_freq=7, alpha=0.2, lr=0.001, batch_size=256, epochs=100, print_log_freq=1, max_seq_length=50, weight_decay=0.0, seed=2022, initializer_range=0.02, num_gcn_layers=2, gnn_weight=0.05, filter_type='db2', pass_weight=1.0, filter_length=4, sigma=1.0, rec_weight=1, diff_weight=1, cl_weight=0.2, without_segment=False, w=2.0, timesteps=50, beta_end=0.02, beta_start=0.0001, diffuser_type='mlp1', beta_sche='exp', data_file='datasets\\Beauty.txt', segmented_file='datasets\\Beauty_s.txt', item_size=12103, mask_id=12102, log_file='output\\GDSDRec-Beauty-0.txt')
+====================  Training GDSDRec at: 2026-01-18 22:54:55.423062 ====================
+{'epoch': 0, 'avg_loss': '9.3052'}
+{'Epoch': 0, 'HR@5': '0.0066', 'NDCG@5': '0.0042', 'HR@10': '0.0140', 'NDCG@10': '0.0065', 'HR@20': '0.0209', 'NDCG@20': '0.0083'}
+{'epoch': 1, 'avg_loss': '9.0002'}
+{'epoch': 2, 'avg_loss': '8.5207'}
+{'epoch': 3, 'avg_loss': '8.1679'}
+{'epoch': 4, 'avg_loss': '7.9329'}
+{'epoch': 5, 'avg_loss': '7.7405'}
+{'Epoch': 5, 'HR@5': '0.0504', 'NDCG@5': '0.0342', 'HR@10': '0.0744', 'NDCG@10': '0.0418', 'HR@20': '0.1097', 'NDCG@20': '0.0507'}
+{'epoch': 6, 'avg_loss': '7.6012'}
+{'epoch': 7, 'avg_loss': '7.4874'}
+{'epoch': 8, 'avg_loss': '7.3934'}
+{'epoch': 9, 'avg_loss': '7.3058'}
+{'epoch': 10, 'avg_loss': '7.2333'}
+{'Epoch': 10, 'HR@5': '0.0687', 'NDCG@5': '0.0472', 'HR@10': '0.0977', 'NDCG@10': '0.0565', 'HR@20': '0.1354', 'NDCG@20': '0.0660'}
+{'epoch': 11, 'avg_loss': '7.1637'}
+{'epoch': 12, 'avg_loss': '7.0998'}
+{'epoch': 13, 'avg_loss': '7.0436'}
+{'epoch': 14, 'avg_loss': '6.9882'}
+{'epoch': 15, 'avg_loss': '6.9391'}
+{'Epoch': 15, 'HR@5': '0.0772', 'NDCG@5': '0.0542', 'HR@10': '0.1074', 'NDCG@10': '0.0639', 'HR@20': '0.1465', 'NDCG@20': '0.0737'}
+{'epoch': 16, 'avg_loss': '6.8920'}
+{'epoch': 17, 'avg_loss': '6.8478'}
+{'epoch': 18, 'avg_loss': '6.8104'}
+{'epoch': 19, 'avg_loss': '6.7694'}
+{'epoch': 20, 'avg_loss': '6.7316'}
+{'Epoch': 20, 'HR@5': '0.0822', 'NDCG@5': '0.0584', 'HR@10': '0.1130', 'NDCG@10': '0.0683', 'HR@20': '0.1506', 'NDCG@20': '0.0778'}
+{'epoch': 21, 'avg_loss': '6.6995'}
+{'epoch': 22, 'avg_loss': '6.6733'}
+{'epoch': 23, 'avg_loss': '6.6445'}
+{'epoch': 24, 'avg_loss': '6.6119'}
+{'epoch': 25, 'avg_loss': '6.5927'}
+{'Epoch': 25, 'HR@5': '0.0827', 'NDCG@5': '0.0595', 'HR@10': '0.1142', 'NDCG@10': '0.0696', 'HR@20': '0.1537', 'NDCG@20': '0.0796'}
+{'epoch': 26, 'avg_loss': '6.5647'}
+{'epoch': 27, 'avg_loss': '6.5430'}
+{'epoch': 28, 'avg_loss': '6.5239'}
+{'epoch': 29, 'avg_loss': '6.5006'}
+{'epoch': 30, 'avg_loss': '6.4852'}
+{'Epoch': 30, 'HR@5': '0.0843', 'NDCG@5': '0.0610', 'HR@10': '0.1136', 'NDCG@10': '0.0705', 'HR@20': '0.1532', 'NDCG@20': '0.0805'}
+{'epoch': 31, 'avg_loss': '6.4615'}
+{'epoch': 32, 'avg_loss': '6.4443'}
+{'epoch': 33, 'avg_loss': '6.4320'}
+{'epoch': 34, 'avg_loss': '6.4111'}
+{'epoch': 35, 'avg_loss': '6.3976'}
+{'Epoch': 35, 'HR@5': '0.0851', 'NDCG@5': '0.0619', 'HR@10': '0.1168', 'NDCG@10': '0.0720', 'HR@20': '0.1565', 'NDCG@20': '0.0820'}
+{'epoch': 36, 'avg_loss': '6.3873'}
+{'epoch': 37, 'avg_loss': '6.3689'}
+{'epoch': 38, 'avg_loss': '6.3574'}
+{'epoch': 39, 'avg_loss': '6.3421'}
+{'epoch': 40, 'avg_loss': '6.3375'}
+{'Epoch': 40, 'HR@5': '0.0854', 'NDCG@5': '0.0610', 'HR@10': '0.1165', 'NDCG@10': '0.0710', 'HR@20': '0.1569', 'NDCG@20': '0.0812'}
+{'epoch': 41, 'avg_loss': '6.3221'}
+{'epoch': 42, 'avg_loss': '6.3148'}
+{'epoch': 43, 'avg_loss': '6.3016'}
+{'epoch': 44, 'avg_loss': '6.2921'}
+{'epoch': 45, 'avg_loss': '6.2861'}
+{'Epoch': 45, 'HR@5': '0.0858', 'NDCG@5': '0.0616', 'HR@10': '0.1161', 'NDCG@10': '0.0714', 'HR@20': '0.1578', 'NDCG@20': '0.0818'}
+{'epoch': 46, 'avg_loss': '6.2719'}
+{'epoch': 47, 'avg_loss': '6.2668'}
+{'epoch': 48, 'avg_loss': '6.2561'}
+{'epoch': 49, 'avg_loss': '6.2477'}
+{'epoch': 50, 'avg_loss': '6.2413'}
+{'Epoch': 50, 'HR@5': '0.0857', 'NDCG@5': '0.0622', 'HR@10': '0.1177', 'NDCG@10': '0.0725', 'HR@20': '0.1575', 'NDCG@20': '0.0825'}
+{'epoch': 51, 'avg_loss': '6.2407'}
+{'epoch': 52, 'avg_loss': '6.2275'}
+{'epoch': 53, 'avg_loss': '6.2161'}
+{'epoch': 54, 'avg_loss': '6.2130'}
+{'epoch': 55, 'avg_loss': '6.2076'}
+{'Epoch': 55, 'HR@5': '0.0880', 'NDCG@5': '0.0630', 'HR@10': '0.1182', 'NDCG@10': '0.0728', 'HR@20': '0.1594', 'NDCG@20': '0.0832'}
+{'epoch': 56, 'avg_loss': '6.2025'}
+{'epoch': 57, 'avg_loss': '6.1965'}
+{'epoch': 58, 'avg_loss': '6.1916'}
+{'epoch': 59, 'avg_loss': '6.1842'}
+{'epoch': 60, 'avg_loss': '6.1756'}
+{'Epoch': 60, 'HR@5': '0.0868', 'NDCG@5': '0.0625', 'HR@10': '0.1182', 'NDCG@10': '0.0726', 'HR@20': '0.1581', 'NDCG@20': '0.0827'}
+{'epoch': 61, 'avg_loss': '6.1703'}
+{'epoch': 62, 'avg_loss': '6.1683'}
+{'epoch': 63, 'avg_loss': '6.1617'}
+{'epoch': 64, 'avg_loss': '6.1610'}
+{'epoch': 65, 'avg_loss': '6.1545'}
+{'Epoch': 65, 'HR@5': '0.0883', 'NDCG@5': '0.0636', 'HR@10': '0.1187', 'NDCG@10': '0.0734', 'HR@20': '0.1601', 'NDCG@20': '0.0837'}
+{'epoch': 66, 'avg_loss': '6.1480'}
+{'epoch': 67, 'avg_loss': '6.1458'}
+{'epoch': 68, 'avg_loss': '6.1402'}
+{'epoch': 69, 'avg_loss': '6.1337'}
+{'epoch': 70, 'avg_loss': '6.1362'}
+{'Epoch': 70, 'HR@5': '0.0882', 'NDCG@5': '0.0635', 'HR@10': '0.1201', 'NDCG@10': '0.0737', 'HR@20': '0.1596', 'NDCG@20': '0.0837'}
+{'epoch': 71, 'avg_loss': '6.1315'}
+{'epoch': 72, 'avg_loss': '6.1205'}
+{'epoch': 73, 'avg_loss': '6.1181'}
+{'epoch': 74, 'avg_loss': '6.1157'}
+{'epoch': 75, 'avg_loss': '6.1119'}
+{'Epoch': 75, 'HR@5': '0.0887', 'NDCG@5': '0.0630', 'HR@10': '0.1186', 'NDCG@10': '0.0727', 'HR@20': '0.1619', 'NDCG@20': '0.0836'}
+{'epoch': 76, 'avg_loss': '6.1102'}
+{'epoch': 77, 'avg_loss': '6.1050'}
+{'epoch': 78, 'avg_loss': '6.1000'}
+{'epoch': 79, 'avg_loss': '6.0983'}
+{'epoch': 80, 'avg_loss': '6.0972'}
+{'Epoch': 80, 'HR@5': '0.0892', 'NDCG@5': '0.0634', 'HR@10': '0.1198', 'NDCG@10': '0.0733', 'HR@20': '0.1612', 'NDCG@20': '0.0837'}
+{'epoch': 81, 'avg_loss': '6.0864'}
+{'epoch': 82, 'avg_loss': '6.0883'}
+{'epoch': 83, 'avg_loss': '6.0837'}
+{'epoch': 84, 'avg_loss': '6.0812'}
+{'epoch': 85, 'avg_loss': '6.0795'}
+{'Epoch': 85, 'HR@5': '0.0893', 'NDCG@5': '0.0635', 'HR@10': '0.1196', 'NDCG@10': '0.0733', 'HR@20': '0.1604', 'NDCG@20': '0.0835'}
+{'epoch': 86, 'avg_loss': '6.0823'}
+{'epoch': 87, 'avg_loss': '6.0770'}
+{'epoch': 88, 'avg_loss': '6.0706'}
+{'epoch': 89, 'avg_loss': '6.0696'}
+{'epoch': 90, 'avg_loss': '6.0699'}
+{'Epoch': 90, 'HR@5': '0.0868', 'NDCG@5': '0.0620', 'HR@10': '0.1193', 'NDCG@10': '0.0725', 'HR@20': '0.1611', 'NDCG@20': '0.0830'}
+{'epoch': 91, 'avg_loss': '6.0647'}
+{'epoch': 92, 'avg_loss': '6.0605'}
+{'epoch': 93, 'avg_loss': '6.0585'}
+{'epoch': 94, 'avg_loss': '6.0586'}
+{'epoch': 95, 'avg_loss': '6.0522'}
+{'Epoch': 95, 'HR@5': '0.0886', 'NDCG@5': '0.0633', 'HR@10': '0.1199', 'NDCG@10': '0.0734', 'HR@20': '0.1604', 'NDCG@20': '0.0836'}
+{'epoch': 96, 'avg_loss': '6.0523'}
+{'epoch': 97, 'avg_loss': '6.0464'}
+{'epoch': 98, 'avg_loss': '6.0479'}
+{'epoch': 99, 'avg_loss': '6.0462'}
+{'Epoch': 0, 'HR@5': '0.0723', 'NDCG@5': '0.0515', 'HR@10': '0.1001', 'NDCG@10': '0.0605', 'HR@20': '0.1357', 'NDCG@20': '0.0694'}
+Finished at: 2026-01-19 00:34:10.975009 ==============================================================================================================
+ diff_weight:1 || cl_weight:0.2 || intent_num: 64 || dropout: 0.5 || w: 2.0 || p: 0.1 || timesteps: 50 || time_cost: 1:39:15.551947
+{'Epoch': 0, 'HR@5': '0.0725', 'NDCG@5': '0.0520', 'HR@10': '0.0994', 'NDCG@10': '0.0606', 'HR@20': '0.1420', 'NDCG@20': '0.0699'}
+======================================================================================================================================================
